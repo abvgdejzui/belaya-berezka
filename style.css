@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Golos Text';
+}
+
+.container {
+    max-width: 1824px;
+    margin: 0 auto;
+    
+}
+
+.title {
+    text-align:center;
+    margin-top: 165px;
+    font-weight: 400;
+    font-size: 24px;
+    opacity: 0.5;
+    line-height: 1.25;
+}
+
+.text {
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 64px;
+    font-size: 120px;
+}
+
+.image {
+    height: 84px;
+    border-radius: 160px;
+    pointer-events: none;
+}
+
+.order {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.order::before {
+    content: " ";
+    position: absolute;
+    width: 80%;
+    height: 2px;
+    background-color: #fff;
+    top: 135px;
+}
+
+.order-button {
+    margin-top: 96px;
+    font-size: 24px;
+    line-height: 32px;
+    height: 80px;
+    width: 300px;
+    border: none;
+    background-color: #fff;
+    cursor: pointer;
+    clip-path: polygon(10% 0, 90% 0, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+}
+
+.order-button:hover {
+    text-decoration: underline;
+}
